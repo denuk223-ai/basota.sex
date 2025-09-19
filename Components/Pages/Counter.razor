@@ -1,0 +1,22 @@
+﻿@page "/counter"
+@rendermode InteractiveServer
+
+<PageTitle>Басота сайт</PageTitle>
+
+<h1>Се щотчик кулько ви випили текіли за сись гуд</h1>
+
+<p role="status">Випито текіл: @currentCount</p>
+
+<button class="btn btn-primary" @onclick="IncrementCount">Нажимайте на сю хуйню</button>
+
+@code {
+    private int currentCount = 0;
+     [Parameter]
+    public int IncrementAmount { get; set; } = 1;
+
+
+    private void IncrementCount()
+    {
+        currentCount+= IncrementAmount;
+    }
+}
